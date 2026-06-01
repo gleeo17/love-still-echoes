@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Love Still Echoes sketch megaphone primary logo</title>
+  <desc id="desc">A horizontal logo with a hand-drawn red megaphone and heart.</desc>
+  <rect width="1280" height="360" fill="#FFFFFF"/>
+  <g transform="translate(58 46) scale(.58)" fill="none" stroke="#E4251A" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="13" d="M98 248c53-8 119-43 196-105"/>
+    <path stroke-width="13" d="M105 315c58 1 127 7 206 18"/>
+    <path stroke-width="13" d="M295 144c51 25 69 149 16 189"/>
+    <path stroke-width="8" opacity=".85" d="M281 158c-36 23-42 137 10 164"/>
+    <path stroke-width="8" opacity=".75" d="M266 211c-18 26-18 62 1 86"/>
+    <path stroke-width="12" d="M92 249c-28 4-40 15-40 39 0 25 13 33 47 28"/>
+    <path stroke-width="9" d="M80 254c-6 17-6 39 2 56"/>
+    <path stroke-width="9" d="M99 252c-8 18-7 42 2 63"/>
+    <path stroke-width="11" d="M139 315l10 100h53l-9-94"/>
+    <path stroke-width="7" opacity=".8" d="M129 344c-5 26-5 53 0 80"/>
+    <path stroke-width="7" opacity=".8" d="M217 333c4 27 6 53 6 80"/>
+    <path stroke-width="11" d="M291 243c18-27 55-18 56 9 1 24-31 44-55 62-26-19-54-39-54-65 0-27 37-36 53-6z"/>
+    <path stroke-width="9" d="M362 104l75-66"/>
+    <path stroke-width="7" opacity=".8" d="M346 127l80-72"/>
+    <path stroke-width="9" d="M386 193l88-32"/>
+    <path stroke-width="7" opacity=".8" d="M379 219l93-28"/>
+    <path stroke-width="9" d="M392 286l87 9"/>
+    <path stroke-width="7" opacity=".8" d="M388 307l88 19"/>
+    <path stroke-width="9" d="M371 363l81 62"/>
+    <path stroke-width="7" opacity=".8" d="M351 345l75 51"/>
+    <path stroke-width="8" opacity=".65" d="M316 339c10 8 17 17 22 29"/>
+  </g>
+  <text x="408" y="150" fill="#241D2A" font-family="Avenir Next, Inter, Helvetica Neue, Arial, sans-serif" font-size="78" font-weight="750" letter-spacing="0">Love Still Echoes</text>
+  <text x="412" y="212" fill="#7E6772" font-family="Avenir Next, Inter, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="500" letter-spacing="0">messages from the heart</text>
+</svg>
